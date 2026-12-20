@@ -7,3 +7,6 @@ desktop.ini
 # local notes — keep personal context out of the public repo
 context/
 Contents/
+
+# local Claude preview config
+.claude/
